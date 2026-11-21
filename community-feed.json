@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-21T07:15:13.370434+00:00",
+  "updated": "2026-11-21T19:20:40.531772+00:00",
   "items": [
     {
       "type": "news",
@@ -23,6 +23,14 @@
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUjZUSUVCX04xLXFaX1pxV0s2ZjZOREo5SGVuU0hPV2xHaVNTN1ZySVdhV1JKWmNBRG5DeUVFaEFZblpTRDU1eTZyX3NHZmJnQmJVTkxkdTY5dkR2VF9WMlljN0F3LUZQMUVYQ18wLVhLY3BWTU5GY3pMeTFfc3M4WnNUOVFJSUFCODZkY3lpVC1FR203WkFVOVB2aE9wSHA0Y1VGTHBab0JKQQ?oc=5",
       "published": "Wed, 17 Dec 2025 08:00:00 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "How private is your period-tracking app? Not very, study reveals | Privacy",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRFR0bHhMN21zZ29RUkFGaEl4b2R0Qzl5UGpLR0kxMTdncnBFUWpWWEdXaG16dEZESFlpZjBMNWRtdDhWZlVuaDFJeW1Fc1NDemVEQkFBS0RtRHNRb3ZvejdjUGFSQVdZQkJuWUNhSlNrUFczRFRaMjI1VzVacTNxMVJnTVhKZkxadnZ5Qg?oc=5",
+      "published": "Wed, 17 Aug 2022 07:00:00 GMT",
       "label": "News & research"
     },
     {
@@ -59,14 +67,6 @@
     },
     {
       "type": "news",
-      "title": "Knowledge, economic, and WASH challenges affecting menstrual health and hygiene among nursing students in Bangladesh using a mixed-methods approach",
-      "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02SzhaVnBHNVZWY1hyY05wLVo5dGF3QnhadDRBYnNWVTdJWU9XU0M3ejZyQ2Ezb2xVSjNsUklJa251T2I2dmxuV0dONml3aDlzNlR0WWF1VnEwalZCOEN3?oc=5",
-      "published": "Tue, 10 Mar 2026 07:00:00 GMT",
-      "label": "News & research"
-    },
-    {
-      "type": "news",
       "title": "Dutch privacy agency warns of risks in period-tracking apps",
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd3ppRjVWQ2F1cE5ZdDdvMy1ubUwxTk52VkI5cEFtVWptQ1YyajZTRUpwekdNMi0wME8yRFhFWVc1ZUJKUGstNm9hM2VsaDhCT0t5eDBGMmM1a21Rc0l5Yk9kLVRPd1ptUlZwa0R3NnZmQzI5VnFJLVZOaGZqcllWODBabmhvWlh6WGxF?oc=5",
@@ -83,14 +83,6 @@
     },
     {
       "type": "news",
-      "title": "Google, Flo Health to pay $56 million in period-tracking app privacy case",
-      "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaHR2alBKMHVRTTJ6YWdJeFJ1VkZlOGNWbUlMeXNMSmNrYU11eDhoUWZMcThoTXFHdXhqM2QxbGo2WWZsdmxTRjJZNHEyQlI4NDNjeG5rSklybVBlU0Vfbk5UQUFKLVZCa0dzZ21wOHZxaE9RT3NFR19NUndYOUpHWHdRSWZTMTZkaHZQT1RTaE9RMGNVN21nQlJCOWhJM01NSUtUX3cwLTRmbkVGWDlEWWNLVW1aQ0FJazNER0kzT05yUk9McHlZc1VVRm5xUzljSDY3REVKeDM?oc=5",
-      "published": "Thu, 25 Sep 2025 07:00:00 GMT",
-      "label": "News & research"
-    },
-    {
-      "type": "news",
       "title": "The Best Period Tracking Apps for Data Privacy in 2026",
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ld0tISk9pU3N1bmlGTDIzZzVDeEowNGhsUzNBMnR1VGRSdFMwZ29VUFh6OGVMSEFXSWFxOHBFZm1KS2lORktyODdMRnNfZGhXY0ptWFEzeFVKWVNUVDh1VU43MA?oc=5",
@@ -99,18 +91,34 @@
     },
     {
       "type": "news",
-      "title": "Report highlights progress in menstrual health awareness but persistent gaps in diagnosis",
+      "title": "Akwa Ibom Pledges Sustained Investment in Menstrual Health Education for Girls, Women",
       "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaUZVQ2hqOUhIcFo0ZzUtUkJYZU9TWms1aU51cTRFd0k2Mk1UNUtrVzExUnhQaDkwMlladVJrVnpuNTBfNjYyN2hvZnhjSXpYV1V5M0pfdnp4TGtiTThucEdWNlR1dGdaOFU3U242Ym5GNzdhQzZ3NllLM0xzc2tpdVhUeFpNUlFyRzVSUnFxR0tIakxVVXNEODRxT2NVNWJXb3Q3Yzd6dGM5UDJoT2I2SzRzWE55VGx1c0ptRzVJYW1jQ2RVakRHSWJPaW04dnctVnk3LVhtYTJfQ0o5ekJhYTB5OA?oc=5",
-      "published": "Thu, 19 Nov 2026 11:02:20 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbkFZOHNDTUFEbWV6YVpfSlloZ2JxQ2VwaEZ5UUJzcTk3SHlzd1MtbUpJTm1BYnlhM0J1dWd2Nk8tX2R5ZlRUT25qbWstc29ndV9pSFo4eVdSTDY4ckdxTzhYWWxMUG0xdHRkcW4zT2RJczBjYzB4VGNhdnRjVTBRRnpjeHMzSzc0UlNYOEt4MzNyYmZ2akdEQ184WUZNSW1zWFlPeWtHaUNRbWRUa01Fd1FIOWJnLVRnYXFNY3l2RENsbEdSc09UNnN4OA?oc=5",
+      "published": "Sat, 21 Nov 2026 14:57:39 GMT",
       "label": "News & research"
     },
     {
       "type": "news",
-      "title": "Akwa Ibom Supports Menstrual Health",
+      "title": "Aisha Mohamed Rashidi, 19 years old",
       "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbkFZOHNDTUFEbWV6YVpfSlloZ2JxQ2VwaEZ5UUJzcTk3SHlzd1MtbUpJTm1BYnlhM0J1dWd2Nk8tX2R5ZlRUT25qbWstc29ndV9pSFo4eVdSTDY4ckdxTzhYWWxMUG0xdHRkcW4zT2RJczBjYzB4VGNhdnRjVTBRRnpjeHMzSzc0UlNYOEt4MzNyYmZ2akdEQ184WUZNSW1zWFlPeWtHaUNRbWRUa01Fd1FIOWJnLVRnYXFNY3l2RENsbEdSc09UNnN4OA?oc=5",
-      "published": "Sat, 21 Nov 2026 03:30:27 GMT",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uaks0UXlJNzhVTFFoSkEwY2JNWlBWdlQwc3BGLWJITGZEOTI3S1Bjc1Q1ZVN5Q0xiQW10Z3EtVkVkTmF5a1hjTG9aTjZFdzkzMXNURkd4TGdMbXNucFVIOWhlZHlEamZNQ2g2Qy0xU042ZW5m?oc=5",
+      "published": "Sat, 21 Nov 2026 13:52:37 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "Ethiopia: Tackling period poverty and stigma",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41NHZCMzNqdmQ4a0JNdHNpcGxGdjJYZU5tWlZlMkdfVnRBTEF1MXNrZ1BhV0kxS1N4VXE4d2R6T2dwU0hCb0hJZkxaTGl3ZTRDZlpjaG01d1ZuRDdrSkMxMjJXczd4NWJyVDN2dmVjZlpBZnBkQkE3SkNsVQ?oc=5",
+      "published": "Sat, 21 Nov 2026 12:07:55 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "Ghazal Alagh Takes 3 Supplements For Period Cramps After Suffering For Nearly 37 Years: Do These Supplements Really Work?",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSWNoTGdjaWV2YTFabzBNU3NFZXJGVFlTaXRodHQycGxheGdldlFaeldKOXY1aWVVVFo2bUtNODlMRWdMVUxRTDdRV25pTXVrclJiZC0zSWNzbFBuMGNHTDhKeEF0NmxkdVIwbVMxWEhCSEw2QWhlT3pucWZ4Y1lEN25ST09DeUQ5ZWFQaWZVb1lRUU5JQlBVTTRPb0FFU2doRDQ2RDVqRG5hcDduU1ozbkZ6VXQyRzZtQjR1SmhxRWxBY20tdGJfLWY3MWdWOERkLVM5NmlMY1IydmowRldhTFk5VTlSTFYxQndyZQ?oc=5",
+      "published": "Sat, 21 Nov 2026 08:47:06 GMT",
       "label": "News & research"
     },
     {
@@ -118,7 +126,15 @@
       "title": "India's Menstrual Leave Policies: From Legal Entitlement to Workplace Access",
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRnd1QndSVGJUNGlhOG1nTzFQaDRoM2RadUh6OFhsV2w3bGZ1VnFkNEo0UmVWYmYydDZJQVdFMkJmMkdkVnF2a1JabTY4aFhnaXlHREdlbzhoTGEySnBkMVdaVzc3Wm8yVmFQejhPSDNQU3lxcTdSeW9lQlg4MVByeVg0TVVyUVdDdW5vTlByemkwck1zNkZEVkl4cE94X0VwSXhSdg?oc=5",
-      "published": "Sat, 21 Nov 2026 02:58:01 GMT",
+      "published": "Sat, 21 Nov 2026 03:42:58 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "Maha govt announces physical test extension for female police aspirants during menstruation",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnRJQWk1VlRSckl0SlZreHViNVZaU1dlQmtyNl9DYW9pUUVxVjcyN0RORGV2UFFhYThjLXdCMkl1S3Y4X0FraXFkYkM3U180WUNFY3V5RWVHenNqeDhGdHl0ZmUwa3g0bGF0YXhTSHViaXhzNWpfdTdwSjRoRnRBZm5uU0tnTENsSjVDdGdnVzhZRDhtNEptdTNDeWNpSkl6QnFIVlFQcGlJekVFNExuTg?oc=5",
+      "published": "Sat, 21 Nov 2026 03:23:19 GMT",
       "label": "News & research"
     },
     {
@@ -135,22 +151,6 @@
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeTQxYzdTWU9DTHQ3WWZ6RFhXV3ZOeWd3NWUwbWFfZFk0ZmRVUTRaX2ZuTm9oRC00RHp2SEx2VWtfZ0YwRlZMandYRGxYVk1pN2RwZDI3NEpjQWZzakxvWThQT1JsZG1PRjZibmR6X0xhbXBwTEhFWDZETmdFU0RWOExjdnRRWHNoZmlVWlIxMGxaQkJzZ1pPMDFrMXU4UQ?oc=5",
       "published": "Fri, 20 Nov 2026 14:16:25 GMT",
-      "label": "News & research"
-    },
-    {
-      "type": "news",
-      "title": "Resource launched to help dads talk about periods with their children",
-      "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV2hHQ2lkb3hUS0xRVFFJM2lrNURrV2I1cDlpaG1lMkxhRXhLSzRibWhFMkFvSVpZX0l1NnlZUmgya1dhSVoxNFhKQjhnZ2FieVRWeFpTdlk3R1RSQ2lBNUFkTjNuaUVhOGF0RnYyYlczV0JPMUZVekxoRDV2MUJBYTc5N1J1b1I1T3JwNFBhWDFfSzFMTGpSTEU0YlRiR2NWTnVUVXZQcXVCWmpOTzJ2WHVxanZVZDFKUHRn?oc=5",
-      "published": "Fri, 20 Nov 2026 01:24:05 GMT",
-      "label": "News & research"
-    },
-    {
-      "type": "news",
-      "title": "How reusable sanitary pads are transforming lives in rural India",
-      "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVU5zOUktUWJLZkV3RDd0aXZkNlNIa2NGeGk5V2czQy1mRUs2c1Y3VFJ5NWNaR1c0d2twZWxidjlnd1ZpUHVTMDkwbGxaZmE3cUtQVU94eFJ0YnZMTU40VThUQW5BTXFLRGh6U0JocFFWVmUwQWdiWl9sN2lzUGFTN3Fpbm5uUTJHNEFIcmltZzNWam15ekVNWGktTTRVaXhMRW5wd0FJUHN1Zk1aVlNUWnVmcDRhcC1WYUtqdW9HTl82dGJi?oc=5",
-      "published": "Fri, 06 Mar 2026 08:00:00 GMT",
       "label": "News & research"
     }
   ]
