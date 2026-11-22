@@ -1,14 +1,6 @@
 {
-  "updated": "2026-11-22T06:56:01.013113+00:00",
+  "updated": "2026-11-22T19:44:34.993185+00:00",
   "items": [
-    {
-      "type": "news",
-      "title": "Study: Menstrual Cycle Irregularities Linked to ADHD, Depression, Anxiety in Girls",
-      "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nSnpJektQSnhVRlk1eGFGYjNQNGkxekIwZTJwejJXN210dnZtQ1lzUFh2eUhWMkxXR3RINlNsTmJjaEk3WF96ZXV2YUtZN1lENlBJQWxPYXVTelR5NU9LWWUtUWgyajZ0OV9xZFlJU2lUZw?oc=5",
-      "published": "Wed, 18 Nov 2026 02:40:30 GMT",
-      "label": "News & research"
-    },
     {
       "type": "news",
       "title": "Supreme Court directs implementation of menstrual health facilities in schools",
@@ -19,18 +11,42 @@
     },
     {
       "type": "news",
-      "title": "How Do Hormones Shape Women’s Brain Health?",
+      "title": "Period & Fertility Tracking Apps: How Safe Is Your Data?",
       "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUlAwV3lMVndwQ3Jad3VCeXFYTHJsTHd4V2hXVDRJbXNjbml5Q3FJWkhyMkFwN0pNS1VjblVlM0dfQzVzZjZnSnhGQ2xyaWdnX0w5bTJtU0FXNUNodUVxTXhXVWJINGxOZDhkTjBHYnM1eWl0ZlczZ0hOUExoUHVjb2NGUjIzZk1hbVpoNWFSSGJkaUppb1E?oc=5",
-      "published": "Tue, 17 Nov 2026 05:08:13 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUjZUSUVCX04xLXFaX1pxV0s2ZjZOREo5SGVuU0hPV2xHaVNTN1ZySVdhV1JKWmNBRG5DeUVFaEFZblpTRDU1eTZyX3NHZmJnQmJVTkxkdTY5dkR2VF9WMlljN0F3LUZQMUVYQ18wLVhLY3BWTU5GY3pMeTFfc3M4WnNUOVFJSUFCODZkY3lpVC1FR203WkFVOVB2aE9wSHA0Y1VGTHBab0JKQQ?oc=5",
+      "published": "Wed, 17 Dec 2025 08:00:00 GMT",
       "label": "News & research"
     },
     {
       "type": "news",
-      "title": "Knowledge, economic, and WASH challenges affecting menstrual health and hygiene among nursing students in Bangladesh using a mixed-methods approach",
+      "title": "Menstrual tracking apps and concerns about data privacy",
       "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02SzhaVnBHNVZWY1hyY05wLVo5dGF3QnhadDRBYnNWVTdJWU9XU0M3ejZyQ2Ezb2xVSjNsUklJa251T2I2dmxuV0dONml3aDlzNlR0WWF1VnEwalZCOEN3?oc=5",
-      "published": "Tue, 10 Mar 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbHhKZlIyTkRiVkFwbWt6Yk95QmZxaHdPSjVzYWc0YTI5dXBuYzN1Z2pxN1EyUmw2cnJjS25xeXNpVjVhVFVUbGpxYjRCemxST1NlWFBpNzByZUZDUkstNm4zNGt4MU9waXRVQTRYa0VuZTl6SmpnVjJxYUlpUXBORzRmVTNNazVTak5F?oc=5",
+      "published": "Wed, 15 Apr 2026 07:00:00 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "All Eyes on my Period? Period tracking apps and the future of privacy in a post-Roe world",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeTBtRjc3UzVrVVhvODlIa1FPMWRYVzBxU2VYbWZldVhtWFZ6ZHR3NHd2cVJ0dEVBdXp0UnVqQ1FWWXJ2UnZpU18zQ0dKclFJX1poSnlTU0QxRVktT0ZRWXZkR2hhNHhQRlVISV9obVNpdldGRjA1aHZEdXE5U2E3cG1kRmZfQU1ScTNWVVJjdklSNHhvWWF4emFqVF9OVWh6MUt1cVp0TFVWM0VSaGNGeVNiSkN6QQ?oc=5",
+      "published": "Wed, 11 Jun 2025 07:00:00 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "How period trackers share your private details",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTERMc0dOcmJib0hZdy1fNkNjVkRrUUozZGUxZ24yUnVXZ1FLM0ZFZ1lDejFJTXA5Q2dvQ1ZSallDcmlaaDFlQ0pxYTVtMjRacWdaTTk4U3VxVWtkOWtkcUpiblRJQU43akNVeXNnbm5GRFpKUldKNUVzNzM1Uzc0SV93NVJuMTRiUkExcHVtNlRWbE9xc3Rn?oc=5",
+      "published": "Tue, 28 Jul 2026 07:00:00 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "Dutch privacy agency warns of risks in period-tracking apps",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd3ppRjVWQ2F1cE5ZdDdvMy1ubUwxTk52VkI5cEFtVWptQ1YyajZTRUpwekdNMi0wME8yRFhFWVc1ZUJKUGstNm9hM2VsaDhCT0t5eDBGMmM1a21Rc0l5Yk9kLVRPd1ptUlZwa0R3NnZmQzI5VnFJLVZOaGZqcllWODBabmhvWlh6WGxF?oc=5",
+      "published": "Tue, 04 Aug 2026 07:00:00 GMT",
       "label": "News & research"
     },
     {
@@ -43,6 +59,22 @@
     },
     {
       "type": "news",
+      "title": "Google, Flo Health to pay $56 million in period-tracking app privacy case",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaHR2alBKMHVRTTJ6YWdJeFJ1VkZlOGNWbUlMeXNMSmNrYU11eDhoUWZMcThoTXFHdXhqM2QxbGo2WWZsdmxTRjJZNHEyQlI4NDNjeG5rSklybVBlU0Vfbk5UQUFKLVZCa0dzZ21wOHZxaE9RT3NFR19NUndYOUpHWHdRSWZTMTZkaHZQT1RTaE9RMGNVN21nQlJCOWhJM01NSUtUX3cwLTRmbkVGWDlEWWNLVW1aQ0FJazNER0kzT05yUk9McHlZc1VVRm5xUzljSDY3REVKeDM?oc=5",
+      "published": "Thu, 25 Sep 2025 07:00:00 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "The Best Period Tracking Apps for Data Privacy in 2026",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ld0tISk9pU3N1bmlGTDIzZzVDeEowNGhsUzNBMnR1VGRSdFMwZ29VUFh6OGVMSEFXSWFxOHBFZm1KS2lORktyODdMRnNfZGhXY0ptWFEzeFVKWVNUVDh1VU43MA?oc=5",
+      "published": "Thu, 22 Oct 2026 07:00:00 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
       "title": "The climate crisis has a period problem",
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVUFk1cUVFNGc3SWItbnpxVl9FVjBrSVNuSzQtU2xSeV9SdmRJbk9vd2drSUdMQjlZaXhES2RoYks1NkExSHJackZ0Ulh6SzZXcVV2VE41R2NlNko4dmFIemdZWXFBZUdya0VEb2lpdE9tbG9lc0FoQjhBVQ?oc=5",
@@ -51,18 +83,26 @@
     },
     {
       "type": "news",
-      "title": "Report highlights progress in menstrual health awareness but persistent gaps in diagnosis",
+      "title": "French activists demand a tear gas suspension over reported menstrual changes",
       "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaUZVQ2hqOUhIcFo0ZzUtUkJYZU9TWms1aU51cTRFd0k2Mk1UNUtrVzExUnhQaDkwMlladVJrVnpuNTBfNjYyN2hvZnhjSXpYV1V5M0pfdnp4TGtiTThucEdWNlR1dGdaOFU3U242Ym5GNzdhQzZ3NllLM0xzc2tpdVhUeFpNUlFyRzVSUnFxR0tIakxVVXNEODRxT2NVNWJXb3Q3Yzd6dGM5UDJoT2I2SzRzWE55VGx1c0ptRzVJYW1jQ2RVakRHSWJPaW04dnctVnk3LVhtYTJfQ0o5ekJhYTB5OA?oc=5",
-      "published": "Thu, 19 Nov 2026 11:02:20 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUktoRmg4b3psdnZvTUxfeDlzNzVRM09SejN1djBPMDdOVldRTm1zbkQxcDhXZmlXemFCdDV2S3RCa3cxOTE4ZDI1NFJOT19WeDhNZ2ozalpwcWFvVHpSaS1oNklLa2MtZmFpUG1NWEhHajVHSXpRMTFEWTAzMmpVUkxMZlFxRkU2d0lUMzZrTkN1dmJmSlFqaDVTUnRvOW40WlRhNTNFQXFJem5WeGcxU0xwWQ?oc=5",
+      "published": "Sun, 22 Nov 2026 17:34:24 GMT",
       "label": "News & research"
     },
     {
       "type": "news",
-      "title": "Aisha Mohamed Rashidi, 19 years old",
+      "title": "French activists demand a tear gas suspension over reported menstrual changes - Union-Bulletin",
       "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uaks0UXlJNzhVTFFoSkEwY2JNWlBWdlQwc3BGLWJITGZEOTI3S1Bjc1Q1ZVN5Q0xiQW10Z3EtVkVkTmF5a1hjTG9aTjZFdzkzMXNURkd4TGdMbXNucFVIOWhlZHlEamZNQ2g2Qy0xU042ZW5m?oc=5",
-      "published": "Sat, 21 Nov 2026 13:52:37 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZ3YwTkN1TXpiS0lWeGYzcTEwdEgxNnRWQXNRdG9DVFR3a1NxcFE1cXcwWFlZclRBSDl6Tm1QUHhqRzB3OG16aWt0VXdoYnBVdW1YeTNPb0dDd2Q4UjhuaExuXy0tS0ZCZTNFTVpFRV9tRzVoYUs4RmROR0VmWGlYSXBjdi0yOElrOGVlbUE1cXUtY1dUNzNBS052d1Q3T1VLem9hNEk4aUZvMkxUaDE1bS1UUXZmQWlJQ0FZZmltUnpZT2thUk5jNHcyamFIQkcteHdIX1Vmak5pbXNsQmNxV1d1WjQtVXFRNmdEYm1BVURER2pNOWtkV1prNy1pUzM3VlRfX2dDOF9hUQ?oc=5",
+      "published": "Sun, 22 Nov 2026 16:38:27 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "Rotary Club of Shimla Royal Brings Menstrual Hygiene and Water Conservation Drive to Rural School in Chopal",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU3M3Xy1rVEdzMnFVTzBDUTJnWDM2V3FYWWQ3aXBMMHhJY25LZWRFS1NfR2pJT0Y2M2VpWjlyeklka2hOLVQzOElteUZMRjJ3UFgtdHFjWk9hbTB1YWZJWkpkMzl1Z3hWUGdIcERLRFlMc0xnWXpFODdxbDRPYWpWN2txVUJ3alBnWDRSYWt1bw?oc=5",
+      "published": "Sun, 22 Nov 2026 07:59:20 GMT",
       "label": "News & research"
     },
     {
@@ -75,14 +115,6 @@
     },
     {
       "type": "news",
-      "title": "Ghazal Alagh Takes 3 Supplements For Period Cramps After Suffering For Nearly 37 Years: Do These Supplements Really Work?",
-      "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSWNoTGdjaWV2YTFabzBNU3NFZXJGVFlTaXRodHQycGxheGdldlFaeldKOXY1aWVVVFo2bUtNODlMRWdMVUxRTDdRV25pTXVrclJiZC0zSWNzbFBuMGNHTDhKeEF0NmxkdVIwbVMxWEhCSEw2QWhlT3pucWZ4Y1lEN25ST09DeUQ5ZWFQaWZVb1lRUU5JQlBVTTRPb0FFU2doRDQ2RDVqRG5hcDduU1ozbkZ6VXQyRzZtQjR1SmhxRWxBY20tdGJfLWY3MWdWOERkLVM5NmlMY1IydmowRldhTFk5VTlSTFYxQndyZQ?oc=5",
-      "published": "Sat, 21 Nov 2026 08:47:06 GMT",
-      "label": "News & research"
-    },
-    {
-      "type": "news",
       "title": "India's Menstrual Leave Policies: From Legal Entitlement to Workplace Access",
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRnd1QndSVGJUNGlhOG1nTzFQaDRoM2RadUh6OFhsV2w3bGZ1VnFkNEo0UmVWYmYydDZJQVdFMkJmMkdkVnF2a1JabTY4aFhnaXlHREdlbzhoTGEySnBkMVdaVzc3Wm8yVmFQejhPSDNQU3lxcTdSeW9lQlg4MVByeVg0TVVyUVdDdW5vTlByemkwck1zNkZEVkl4cE94X0VwSXhSdg?oc=5",
@@ -91,10 +123,18 @@
     },
     {
       "type": "news",
-      "title": "Maha govt announces physical test extension for female police aspirants during menstruation",
+      "title": "Delete These Apps Immediately: Why Your Period Tracker Is a Digital Trap",
       "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnRJQWk1VlRSckl0SlZreHViNVZaU1dlQmtyNl9DYW9pUUVxVjcyN0RORGV2UFFhYThjLXdCMkl1S3Y4X0FraXFkYkM3U180WUNFY3V5RWVHenNqeDhGdHl0ZmUwa3g0bGF0YXhTSHViaXhzNWpfdTdwSjRoRnRBZm5uU0tnTENsSjVDdGdnVzhZRDhtNEptdTNDeWNpSkl6QnFIVlFQcGlJekVFNExuTg?oc=5",
-      "published": "Sat, 21 Nov 2026 03:23:19 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT282V1BzbHMyMXpvYm9TREJyRGR1dEVFNi1FaVdZSUxkdGpEVUplOWlkYm1YNHVQVWlkSTZqUXc5MmZYc2NFMmlldldSdFdVOTJ5MDNFa3ZRWVdoRnhCM3I4Q0htZlhSUE1tcUdWek53QkJ3ekR4aWV3SWdMOHFYaXd3NHJKYzFTaFdZMDlERWM4ZGVMN29FM2tycVppU2kwbjdfTHUzbw?oc=5",
+      "published": "Mon, 17 Aug 2026 07:00:00 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "Rights beyond the pad: making menstrual health services work in every school",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd2NyY0NZbXdSWEh1VEJTYWxGMUxRaG9QSjZoYkN2SkMwa0ZSN1dEaG9BVWFfenFWX0F0R1M3dFM2bjN5eWhIdTFsQlUxVy1hTVFETC1KYlFxQXBnTDUxQ1hiczBHM2pkaC1YTXZwTXBBTE5qQlBzTks3MzFRVEVvNkhjRVdtUVRMTk54eEdhWXljM2Q2Mmo1T2lHc2ZaRHhHRG5RckVkdzM0cktTcmR4NHY5RDFqZFJhU0c1bHJDVmVOSGNZQ3N1MzdwMnpsWkViVlHSAdgBQVVfeXFMUFdDME5uRXpCeU1qRXp5djNCajloMU14czJkQUNuWVRPVXhaRVZKUDRlY3Jkem9WekIxcEM0S1RMUE1tTjBFNnJmZEVlMU1EbDFQa1JzRW1oSEFyX21oZ3lzMTB1Qkg1R3BvdG45QmVUSUhUcnVzWWd3bklGaGNzTjlCb1ZEdkxna2dTdXlGZ2NIRW8zTTg0ZFdVSk93OHVqODgtdVc5cmVweGJDSXNJMU44ZzIxdjZmWlBGSVk4Yy1oZmFsUzZDUEtUNWFVcXZ5NGl5SV9CWWhY?oc=5",
+      "published": "Mon, 16 Nov 2026 14:45:36 GMT",
       "label": "News & research"
     },
     {
@@ -103,6 +143,14 @@
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeTQxYzdTWU9DTHQ3WWZ6RFhXV3ZOeWd3NWUwbWFfZFk0ZmRVUTRaX2ZuTm9oRC00RHp2SEx2VWtfZ0YwRlZMandYRGxYVk1pN2RwZDI3NEpjQWZzakxvWThQT1JsZG1PRjZibmR6X0xhbXBwTEhFWDZETmdFU0RWOExjdnRRWHNoZmlVWlIxMGxaQkJzZ1pPMDFrMXU4UQ?oc=5",
       "published": "Fri, 20 Nov 2026 14:16:25 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "How reusable sanitary pads are transforming lives in rural India",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVU5zOUktUWJLZkV3RDd0aXZkNlNIa2NGeGk5V2czQy1mRUs2c1Y3VFJ5NWNaR1c0d2twZWxidjlnd1ZpUHVTMDkwbGxaZmE3cUtQVU94eFJ0YnZMTU40VThUQW5BTXFLRGh6U0JocFFWVmUwQWdiWl9sN2lzUGFTN3Fpbm5uUTJHNEFIcmltZzNWam15ekVNWGktTTRVaXhMRW5wd0FJUHN1Zk1aVlNUWnVmcDRhcC1WYUtqdW9HTl82dGJi?oc=5",
+      "published": "Fri, 06 Mar 2026 08:00:00 GMT",
       "label": "News & research"
     }
   ]
