@@ -1,14 +1,6 @@
 {
-  "updated": "2026-11-23T07:45:05.252788+00:00",
+  "updated": "2026-11-23T23:57:05.068277+00:00",
   "items": [
-    {
-      "type": "news",
-      "title": "What does menstruation mean to you?",
-      "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93b09WVXI4Q2o0RUQ2N1g2d0RpWFVjSnl3aGZ4SVZnUWgwLURsZU1ld0VXeElieGV0bWwwYXNNbDlTM2hWYTE4NkNvdEdQLVYwY2IyemU4aTBGbWNzZDRENFZwbnpRdzBROUJtd0djN3A5ODBsTkl5MGFMbw?oc=5",
-      "published": "Wed, 23 Sep 2026 07:00:00 GMT",
-      "label": "News & research"
-    },
     {
       "type": "news",
       "title": "Exploring what teenage girls know about menstrual health and how they learn about it",
@@ -35,10 +27,10 @@
     },
     {
       "type": "news",
-      "title": "Period & Fertility Tracking Apps: How Safe Is Your Data?",
+      "title": "How private is your period-tracking app? Not very, study reveals | Privacy",
       "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUjZUSUVCX04xLXFaX1pxV0s2ZjZOREo5SGVuU0hPV2xHaVNTN1ZySVdhV1JKWmNBRG5DeUVFaEFZblpTRDU1eTZyX3NHZmJnQmJVTkxkdTY5dkR2VF9WMlljN0F3LUZQMUVYQ18wLVhLY3BWTU5GY3pMeTFfc3M4WnNUOVFJSUFCODZkY3lpVC1FR203WkFVOVB2aE9wSHA0Y1VGTHBab0JKQQ?oc=5",
-      "published": "Wed, 17 Dec 2025 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRFR0bHhMN21zZ29RUkFGaEl4b2R0Qzl5UGpLR0kxMTdncnBFUWpWWEdXaG16dEZESFlpZjBMNWRtdDhWZlVuaDFJeW1Fc1NDemVEQkFBS0RtRHNRb3ZvejdjUGFSQVdZQkJuWUNhSlNrUFczRFRaMjI1VzVacTNxMVJnTVhKZkxadnZ5Qg?oc=5",
+      "published": "Wed, 17 Aug 2022 07:00:00 GMT",
       "label": "News & research"
     },
     {
@@ -67,10 +59,26 @@
     },
     {
       "type": "news",
+      "title": "North Country researchers to discuss rural women's health on National Rural Health Day",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVkVmRkp3WF9vZG84YmNOc2t3NEZTaC1KaTZ1U3BCSm9mYkxCNHo5aGRWcURlRG42WGppeThiMUhhQW9yMWtHaWxvY1VPbU9ZbHVpNG1WTlZCZnowek1oRWlBcEkxbm0xRlZHRjBMTFZvd3FlQTEwNUxlbUl4Nm5BdUdObXVYQjFVNE02VkNqYjRwRTdmdTRDR0hxTk9mZVpLd2dUc0xtaDJTLUJqWEFiU1BOX2xPdUs1cGc1djBEcXZZWlRjV1hPcG8wMDhGWHdVMTk2UEd2WWp2VnhLS3BFdkhMVzMyZTQ?oc=5",
+      "published": "Tue, 17 Nov 2026 21:51:38 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
       "title": "Dutch privacy agency warns of risks in period-tracking apps",
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd3ppRjVWQ2F1cE5ZdDdvMy1ubUwxTk52VkI5cEFtVWptQ1YyajZTRUpwekdNMi0wME8yRFhFWVc1ZUJKUGstNm9hM2VsaDhCT0t5eDBGMmM1a21Rc0l5Yk9kLVRPd1ptUlZwa0R3NnZmQzI5VnFJLVZOaGZqcllWODBabmhvWlh6WGxF?oc=5",
       "published": "Tue, 04 Aug 2026 07:00:00 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "Voices of Change Help Break the Silence on Menstruation",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN2pqLTZrNjVzc2VhSzR4NEU3UV9LQmprZ3V6SENNdmJmVlNocUN2ZHFDeEd6b3JsYmF6ZUZ6VzBoR3hnaENyVkNDbzZ5YXhvaTc1V1BNWVF2WjBQZ2pVWFRrdk5zRFBxSDhRZmtqTDFRQ0ZtQXc4R1YxYU9zQlhwTk91SlIwbTRrRHc?oc=5",
+      "published": "Tue, 02 Jun 2026 07:00:00 GMT",
       "label": "News & research"
     },
     {
@@ -91,34 +99,10 @@
     },
     {
       "type": "news",
-      "title": "The climate crisis has a period problem",
-      "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVUFk1cUVFNGc3SWItbnpxVl9FVjBrSVNuSzQtU2xSeV9SdmRJbk9vd2drSUdMQjlZaXhES2RoYks1NkExSHJackZ0Ulh6SzZXcVV2VE41R2NlNko4dmFIemdZWXFBZUdya0VEb2lpdE9tbG9lc0FoQjhBVQ?oc=5",
-      "published": "Thu, 19 Nov 2026 11:47:04 GMT",
-      "label": "News & research"
-    },
-    {
-      "type": "news",
       "title": "A Sample Grant Proposal on “Women’s Health and Dignity: Improving Menstrual Health Education and Access to Product”",
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNamZHcDhEVjdfOGkzM0MtRmdEV0VLUE5kX0V4dDhQTGNZcklSUUljRGRvRThWckxCNlRRUnE4SW4zRml3emNqbWJ2M0ZFdGVNX0NTRW9rVVlNYktmX0ZfcFVfcnRZc3hUN0t3ZWtFRGJoUlRfODdOOEZKSXZ4R2NTQUswa0RpckVwMzkyY20tRGc0U0NSMEtqZGJ2TFpNcUpEeW5rbjRTXzUwNnFVVjV5WFBZR1h6X1JfSnNGbWZaTWV4d25fRDZTZ1V5T0RnMlBSa2l0R2tlQ3dDTk1BT3pVV21Ealp5ekYtS0Ew?oc=5",
       "published": "Sun, 22 Nov 2026 23:23:27 GMT",
-      "label": "News & research"
-    },
-    {
-      "type": "news",
-      "title": "French activists demand a tear gas suspension over reported menstrual changes - ABC News",
-      "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ1h4Rm5nRS1pOThwN2ppOXFZbmxtM1JSZUM5dUJsNmI1VmRLTlVJbThsSG56NWd5TTBuMXI0YkVSS3R0OFZseVhHTGpaU2Q1LVd4b3U1a0o0V1F1NUlJazZtSTFtRFJseENWcThQRmR2ejBjWWpHalpnaVRkT3lqTV9OaFNIVldseGpLQVk0ekNndDFtSkJQRzFjcjBNZnROV1BZSG1qT0dKbWlfRXg4cdIBtgFBVV95cUxNMWZLeERLUElkci1Wcll3c1NyX0M4YW45MnJ4a25NUTgteng4bUJ2T2lMRnZGRF84TXlmX0NsR0ZpZUpjWFZJcE10N2xpQlU0eEl0WW9pcG9fSXZLUDZtRlN6cHNPR1ZIRmdnVDR0a0tnZ0xMR0xHR1FYZVFrdTF3bVdtdTEyRktBTjJ4bnZUWm44V0xFSDJFdWtCSW85TTJ4RVM4RkkzZEdEOVlVSzlHUjl4UkUxUQ?oc=5",
-      "published": "Sun, 22 Nov 2026 12:39:59 GMT",
-      "label": "News & research"
-    },
-    {
-      "type": "news",
-      "title": "Rotary Club of Shimla Royal Brings Menstrual Hygiene and Water Conservation Drive to Rural School in Chopal",
-      "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU3M3Xy1rVEdzMnFVTzBDUTJnWDM2V3FYWWQ3aXBMMHhJY25LZWRFS1NfR2pJT0Y2M2VpWjlyeklka2hOLVQzOElteUZMRjJ3UFgtdHFjWk9hbTB1YWZJWkpkMzl1Z3hWUGdIcERLRFlMc0xnWXpFODdxbDRPYWpWN2txVUJ3alBnWDRSYWt1bw?oc=5",
-      "published": "Sun, 22 Nov 2026 07:59:20 GMT",
       "label": "News & research"
     },
     {
@@ -131,10 +115,42 @@
     },
     {
       "type": "news",
-      "title": "Ethiopia: Tackling period poverty and stigma",
+      "title": "Periods Without Shame: Breaking the Silence",
       "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41NHZCMzNqdmQ4a0JNdHNpcGxGdjJYZU5tWlZlMkdfVnRBTEF1MXNrZ1BhV0kxS1N4VXE4d2R6T2dwU0hCb0hJZkxaTGl3ZTRDZlpjaG01d1ZuRDdrSkMxMjJXczd4NWJyVDN2dmVjZlpBZnBkQkE3SkNsVQ?oc=5",
-      "published": "Sat, 21 Nov 2026 12:07:55 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BT3NaV3lLM3Zqc0VybnRnRGg4dENmOWpwbHlYckVnaGFvMy1Ya0JXVkxNRzlVWnI2UXpPUkJEbTlZV1lvbEJvUUxEbEplblNnY2xmMnBfbVlHSUJxREFLVG1tX0NHUHR1M2szZlowanc2ZHhjSVJRMTFB?oc=5",
+      "published": "Mon, 23 Nov 2026 22:36:42 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "Prepared, not ashamed: Menstrual health for girls in Cambodia and Bangladesh",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObEtMRDZzTE43LU01U19OQlMtdzBnR01qVXJWMmRSdmhabXJGSmVMd3d2am5HZW5ySENxVVpHd0FWRnN0XzRnb1VGSWpXdHRlb01wVFBPZ0oxM0UzemVYc3FhZDZJS3dmVHA5QUhvV3FKM0d5WjFUR2ZDMVdSLTM1dmFuZmdHMnhQVVlpZG1hOVJVeXdmRXc?oc=5",
+      "published": "Mon, 23 Nov 2026 21:03:48 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "Connecting menstrual health and heart health",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUVU3ZVFDSzRlWHBtelV5Yzg1Wk1pZzJ3RDh3am1iTGlpVE96RGRDc1hqQVdScDZ4T3lSWC1wRldSN1M3R0hFWDZJT2x6NWtxalNfamZoZnhwNzZIQTNoMkQ1eW5LSXIwQ2EwYlJRVFZwdHZ4dUl4S2lwU2R5QllhVzJxeXVQa2stVWVacjhiRjlLUQ?oc=5",
+      "published": "Mon, 23 Nov 2026 19:30:00 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "Connecting menstrual and cardiovascular health in adolescents",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMU5DSFl6WV9wLS16VkNWaDR2WUphd05zRy1GLTdhZ1l5SDFhYTlrYVlkS0lodnpJNTZGcU5ZTGJta0x3Qk1GOEx4dGN2cGE0QTdMd0dqXzI1dHFjSUhYRk1CdHQ3ODdUMjRtX21VbFY4bnptdllnQzA3Ul9pN0hlUTY0NHlkZV85LThES1ZieXNaR0ExWU9JSA?oc=5",
+      "published": "Mon, 23 Nov 2026 18:15:54 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "Germany restaurant owner plans women's shifts around menstrual cycles",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMnlYUHJodXVuaWtJaHI4aTlaMm4zMGZUUmxRNmxyY01qdDhacmxVMmlSV29kYXBycDFUTUFoVGo4UWtBdHZrOXgtbFdtRFhYbzA0UW9WcFF0RXgxMEVPNUhueGpfUGFneU5XQ3FpVnp6enY4VExOMktZTzFJMzZqWVJhQU4yS0V3d09raHRZQ2l4Y0QyR0JpMDBubDRvUGhZNlllNUZRQQ?oc=5",
+      "published": "Mon, 23 Nov 2026 09:06:49 GMT",
       "label": "News & research"
     },
     {
@@ -142,7 +158,7 @@
       "title": "Climate Stressors Intensify Everyday Menstrual Health Challenges in Urban Bangladeshi Slums",
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYThhOUxRZmpZa2RKWEk3d2ZGd0VfeDNqN1pua0xUelhmVlpYQUZHcDFJQ2EySkdOUnZRbE5nTjhtOEFXZHRDZXNzN2pObC01ajFNTDJ3cE1XT090X2FSSWxDdTRicFAwUWVhVHUxcm5XS29wTTNtQ0JhV1NLQkt2Rm1oeGJYM3VhTjI3dVRscXN6QlQ4RlVSaWtCODJpc3pvbndZWmMxSmJ6dzBDakYtbFNHazdaOFk?oc=5",
-      "published": "Mon, 23 Nov 2026 07:00:07 GMT",
+      "published": "Mon, 23 Nov 2026 07:04:21 GMT",
       "label": "News & research"
     },
     {
@@ -159,22 +175,6 @@
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd2NyY0NZbXdSWEh1VEJTYWxGMUxRaG9QSjZoYkN2SkMwa0ZSN1dEaG9BVWFfenFWX0F0R1M3dFM2bjN5eWhIdTFsQlUxVy1hTVFETC1KYlFxQXBnTDUxQ1hiczBHM2pkaC1YTXZwTXBBTE5qQlBzTks3MzFRVEVvNkhjRVdtUVRMTk54eEdhWXljM2Q2Mmo1T2lHc2ZaRHhHRG5RckVkdzM0cktTcmR4NHY5RDFqZFJhU0c1bHJDVmVOSGNZQ3N1MzdwMnpsWkViVlHSAdgBQVVfeXFMUFdDME5uRXpCeU1qRXp5djNCajloMU14czJkQUNuWVRPVXhaRVZKUDRlY3Jkem9WekIxcEM0S1RMUE1tTjBFNnJmZEVlMU1EbDFQa1JzRW1oSEFyX21oZ3lzMTB1Qkg1R3BvdG45QmVUSUhUcnVzWWd3bklGaGNzTjlCb1ZEdkxna2dTdXlGZ2NIRW8zTTg0ZFdVSk93OHVqODgtdVc5cmVweGJDSXNJMU44ZzIxdjZmWlBGSVk4Yy1oZmFsUzZDUEtUNWFVcXZ5NGl5SV9CWWhY?oc=5",
       "published": "Mon, 16 Nov 2026 14:45:36 GMT",
-      "label": "News & research"
-    },
-    {
-      "type": "news",
-      "title": "NGO takes comic-based menstrual health education to Ikorodu schools",
-      "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeTQxYzdTWU9DTHQ3WWZ6RFhXV3ZOeWd3NWUwbWFfZFk0ZmRVUTRaX2ZuTm9oRC00RHp2SEx2VWtfZ0YwRlZMandYRGxYVk1pN2RwZDI3NEpjQWZzakxvWThQT1JsZG1PRjZibmR6X0xhbXBwTEhFWDZETmdFU0RWOExjdnRRWHNoZmlVWlIxMGxaQkJzZ1pPMDFrMXU4UQ?oc=5",
-      "published": "Fri, 20 Nov 2026 14:16:25 GMT",
-      "label": "News & research"
-    },
-    {
-      "type": "news",
-      "title": "Why menstrual-health policy must move beyond products",
-      "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnZFSkV5Y090Q3FIUzh6ZExESFJfSnQ1WEV5SVkxRGRMQUowTEhUSmsxN1R3a1pIbm9xWVNvOVhrUnhHZ3pjRE5icEdWdjRISmxxMEIyR0NkbDBaNGliZXNuSjhhVnk4UE9ZS0pXUnVCMDRXcEpRQWxOZTlyY0JRb2dQekd6RnhmaVdoMHM1Slg1SlBqeWlCUzlGSThhcTZfb19YeWc4dGxQTUZRNHc?oc=5",
-      "published": "Fri, 19 Jun 2026 07:00:00 GMT",
       "label": "News & research"
     }
   ]
