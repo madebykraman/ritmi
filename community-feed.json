@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:54:29.800524+00:00",
+  "updated": "2026-12-05T07:54:16.145427+00:00",
   "items": [
     {
       "type": "news",
@@ -23,6 +23,14 @@
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOak5pMmN5SUFablhmTVJsUHVJN2tnN284NHNpY3pOazZQV0pRVVQ0Z2hsSEo0MmlDQjI5b3ZSbEozaHR3TTBsY3Ewemx3UEhOZVdYYkFnQmljYnpoMHYyUGhZMjF6N2hpMWp2YzUwUHFSeVRpN2dMeERSYk9jOHl6eFVHc1hySng3U2k5YmNtRUZldXZmTC1RM21FNmpOcGI5Z3NFNTdtelV2NFIyd2p1dmdFOA?oc=5",
       "published": "Wed, 18 Feb 2026 06:36:12 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "Sanitation barriers, lack of awareness and unaffordability affecting menstrual health management among urban low-income group, informal sector women workers: A study from Mumbai suburbs",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rMUM2aE8tcmExQ3JqWTZtQk5yUHY1eVlDa2d6LW1CdjZydDR0aWVfcl9PWEVMcm1EYWZRRGw5VmRzRHV6V3dXbjlKQlVkWWhOaEtnNVQzVmJTSFRIamViNFRldnBzcl9JbU1YZnpkT21zZEhBMjRTZkhuUVU?oc=5",
+      "published": "Wed, 16 Sep 2026 07:00:00 GMT",
       "label": "News & research"
     },
     {
@@ -95,14 +103,6 @@
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnZFSkV5Y090Q3FIUzh6ZExESFJfSnQ1WEV5SVkxRGRMQUowTEhUSmsxN1R3a1pIbm9xWVNvOVhrUnhHZ3pjRE5icEdWdjRISmxxMEIyR0NkbDBaNGliZXNuSjhhVnk4UE9ZS0pXUnVCMDRXcEpRQWxOZTlyY0JRb2dQekd6RnhmaVdoMHM1Slg1SlBqeWlCUzlGSThhcTZfb19YeWc4dGxQTUZRNHc?oc=5",
       "published": "Thu, 18 Jun 2026 07:00:00 GMT",
-      "label": "News & research"
-    },
-    {
-      "type": "news",
-      "title": "Health Tech Firm Emm, Wellcome Sanger Institute to Build Menstrual Fluid Dataset",
-      "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSW1xaUFGd0FxNkozSEZyckItd1FhUHNCYzRlTlFZOGg3VklERjlpeVVvbjc3S3V5MW9EbGY1WWNxcnZUMmtVamtURW5uMkFXQXpKVmZ0eFpndXoxU0s2Vks4REo0YXljWC12bjhYZkJnamZ2NDJObWxvNmsxa2xaTklsWk9JUV80OHZIVUJ3bWRpWXM?oc=5",
-      "published": "Mon, 30 Nov 2026 15:20:00 GMT",
       "label": "News & research"
     },
     {
