@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:09:13.228489+00:00",
+  "updated": "2026-12-18T05:29:06.449255+00:00",
   "items": [
     {
       "type": "news",
@@ -7,14 +7,6 @@
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93b09WVXI4Q2o0RUQ2N1g2d0RpWFVjSnl3aGZ4SVZnUWgwLURsZU1ld0VXeElieGV0bWwwYXNNbDlTM2hWYTE4NkNvdEdQLVYwY2IyemU4aTBGbWNzZDRENFZwbnpRdzBROUJtd0djN3A5ODBsTkl5MGFMbw?oc=5",
       "published": "Wed, 23 Sep 2026 07:00:00 GMT",
-      "label": "News & research"
-    },
-    {
-      "type": "news",
-      "title": "Exploring what teenage girls know about menstrual health and how they learn about it",
-      "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZVgtUjRaREE1TUNiZ25RY005WHRPbWNkaloyeTRpcWtHQzh6RVBjLXY4S2hiX3NRdERHM1gxQVpDQ0ZKQmxra0U5Y3ZlZThVNUZHdWxwLTM0UE9lb2gxSnJwT3p1Ny1kRlpGRzdKZEJEbGVXNkN6V2NHeWRiTGxxeTBRUExTcVY4ejJ1WG5SZUFsZ1IwbFFGMDJuclBiRUFqS1NEcktXdXVEcUswTF9ZYXhVeC1rQQ?oc=5",
-      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
       "label": "News & research"
     },
     {
@@ -51,6 +43,14 @@
     },
     {
       "type": "news",
+      "title": "Why menstrual-health policy must move beyond products",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnZFSkV5Y090Q3FIUzh6ZExESFJfSnQ1WEV5SVkxRGRMQUowTEhUSmsxN1R3a1pIbm9xWVNvOVhrUnhHZ3pjRE5icEdWdjRISmxxMEIyR0NkbDBaNGliZXNuSjhhVnk4UE9ZS0pXUnVCMDRXcEpRQWxOZTlyY0JRb2dQekd6RnhmaVdoMHM1Slg1SlBqeWlCUzlGSThhcTZfb19YeWc4dGxQTUZRNHc?oc=5",
+      "published": "Thu, 18 Jun 2026 07:00:00 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
       "title": "C’River First Lady Champions Menstrual Health, Distributes Hygiene Kits to 400 Girls, Women",
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUVBLU1Y0LVJuaXlGVUlNYlk0eXJOcU1uWkotN195bEprQlVDSUphOHlpeXp5UjducUNYWGRpbjdOY08wWHprVFdKZUN6cHZBX3FtVkx1dmxKVWpyQWNUNmxwYUNEVlE0bzQ3MTdES1V0TmFZUDRSOE5PWXJYNzNOTll1dndKNDRYS2xRYktmR2t6cS1NS1E2Y0IzcWtya3FzUEZvOEduSjdaRWI2anZYMnhfbmVteVZiblg2OFVMM0xfclk?oc=5",
@@ -83,14 +83,6 @@
     },
     {
       "type": "news",
-      "title": "The overlooked role of oral health in women’s hormonal wellbeing",
-      "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNenYtdjFJNEdTejZiZnJVWnlWNWNQLW1UT2RDdzJwZEZRYXVYbjh3VERsbVBxdW5SWm00NzJSTzlPWnc5b2l3TXJNd3NVeTZVa1E0T1VfaVVtclN5dnpiUkJhRDd5Rkc4YTE2RVhfOXdHdmx5WGtxU3NKRGwzUy1IcGRlNzI1WXZBTTM1bm9PenplUzFjeHl3MWNFN3JjNkk?oc=5",
-      "published": "Thu, 17 Dec 2026 13:51:21 GMT",
-      "label": "News & research"
-    },
-    {
-      "type": "news",
       "title": "Supreme Court Asks BCI to Explore Menstrual Health and Leave Policy for Women Law Students",
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX3VFR1VTTWxaTWhXYkpqVC03SXFNMy1EZGswd0hJaV9TeDZmaWVHVU84RTlFeDJiM2M2NjhCN2hIaXhzTVI0TXJJUllkUnE4WWdhQ01oYmE0YV9wbVdkU1d3Um9hNXF0TzE5MHZQdnpPYXdFeS1jYUt6S1pVOVk1QTJlNl9DbXFWNlVnemllWnJ2QlE?oc=5",
@@ -103,14 +95,6 @@
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMWNUWXpnZGFqamltQ1dOS0JaOURUS01BTXh4dV9oSGdkQldoWVlMX0JmWTJhb0J5ZGFKbzBCVjh1MWpjNVU0TTh0c3hmUzRaRU9XeVVDdDZCV0Y0c0ItZkZMQV9HQUhkMVNfYS1CLTNjQ3dYcUg5SlBhQWVmOWpydWN0V3lkSVc2RFVzdGFvdXNRLXRFUHllcko3RW9Kc1d5VFJGdjFSS3g3UQ?oc=5",
       "published": "Thu, 17 Dec 2026 09:04:00 GMT",
-      "label": "News & research"
-    },
-    {
-      "type": "news",
-      "title": "Supreme Court asks BCI to consider framing menstrual leave policy for law students",
-      "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVnlPWWxhQjA2N3l1VTFEUExVQnZoNUVGQjE4cFp1ZFgwb21HSTVhZ3BCcXBvZmxaRHBhSzQ1TFdDYVFZTWlIY1lnMl9mS2tkWFNjbllnM3RPN1o2ay1WbWgzaXlQak1jXzUyQ3FGaS1ubWdIc2Vnd3BKajdZYmZGN0p4MzlPTGZsZ3Z2WWloLU9BRGh1ckN0bV9Ud0wwSGdUTXp6QThrcERpVVlhb21QalFZeXNfbTNBbDQ2OEVDU2M5Zlpi0gHSAUFVX3lxTE1TRk9nOFlCWFBjVzJrNkJ6ZFE5c1lCSy1zc0pIUVA1eF81ZkdKdjljblhhbVlCODV2Rm5aRXVuUFlDOUhmamVoN2FvdlJxN1BDZmIxalQtQ2ZLMmUwcXFmQWM5QnJELU4tamdxOHE3cXZ4Z1pxNVNyeWtwb09ZYzV0eFpUd0FTZFJ4aXdrRlNQYVU3Nlc0OGxncVNrUnB4ZHJLdXItSEhycEl4VTRWaTZWaDJuYnJlZFFSNnAwZnkycW5VeUMyX1ZJMWtQbjJQQ0NDZw?oc=5",
-      "published": "Thu, 17 Dec 2026 06:25:18 GMT",
       "label": "News & research"
     },
     {
@@ -159,6 +143,14 @@
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PNnVSUGxaZTZwQVd4am10Ulp5RC01bWdUdm1GRnk2Um5BWlQxRG05bXdVN1FmaGJaWld3SXBUbFlNaVR1bzVBWEJ0cnZDTmZzMjVMNGd0V0RucFpsVFBGWkNrNUZVQTFUcnBJVFVRaUNsNEU?oc=5",
       "published": "Fri, 21 Aug 2026 07:00:00 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "The Hidden Costs of Menstruation",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oUTVTTm9Pa2wtaWo2NGpzUnNndHExX1pGZ2VmdTRJUmVHdVkxRFlBQ3BMbFktNWJxTVNVSkhLQUNtbzB0Y2ZaN01qR1hDVGFPanAxQUVTVGRsSk03UWhVUERhZ2pvejJyQlRXbDNtNVlUS2JnQWFBTQ?oc=5",
+      "published": "Fri, 18 Dec 2026 04:28:47 GMT",
       "label": "News & research"
     },
     {
