@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:03:51.045060+00:00",
+  "updated": "2026-12-19T05:19:33.146957+00:00",
   "items": [
     {
       "type": "news",
@@ -27,6 +27,14 @@
     },
     {
       "type": "news",
+      "title": "Tear gas or something more? French women report menstrual problems after protests",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNamNJcmM5SGxuY21PNjJFajBteHJhZHFpTzZkMExJYi1UOWcxWUpyVFlkQWxVQTRqcTA4SnhJTUVTXzNnYUdGanM0WnlDYWN0NWd4OE8zM0dqY09kV1p1UnF5WE9aYldmaUlNQkZSZ2Y5azl5YmJmZUpIeFRBTGdqV0JzcXJPU0w2TU43YkVoQVE5cGgzRWFiVUVsSVRTUGszNDgzcmJ4ak1xRTFJRFhwcHM3M29RWEQxRTF0SFJqVGZLZ9IBxwFBVV95cUxNQU56Y1c4VWItMHZFSklpTUMxQ09IWVlvSG9OU01LVHRxcThhbXBlMVY5YnZBTndmVWdxVU9ITGNNcUdnUWZkOUY5T3YtVXVrRk9POFl1TWFOSXdHSFV6VGdZcVhRVVNIVzRDelZsOHkzcDhpLVNjUGw1N25lUktCVThWeXRlN0wySlVxcDExTnNfYUhVVUYyWEpNU1BTVTBvRWRoYklCN2RfN0k1Zi1NUzZ0Q0tZN2tRLXU0NnBfTDFWRy1rYkln?oc=5",
+      "published": "Tue, 15 Dec 2026 09:15:39 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
       "title": "Bonn Dialogue: breaking the cycle – putting menstrual hygiene at the centre of environment and health",
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxORjRmRWthZkpMNUt6cXBGNmZaaVVGYjdQUlZfTHNFWGo2NlF4bEhMOThtWnlaVkRERTZ5VmxYSFkxb1V4b0FZc0NqdEw0UjNOSXVrOC1pYVRRdUlGaEVNZHJtX1pRUFhWaHFnalprczVlXzdvempyTEZRMWhodXVfT2tUX05ZMkM0R1E4a29MNTRnMmpkTFpnN2RfMi14RDNMbE5ldGpSWGZyTFE0aV92U0NLbzdFWXhJblJxbjd1QWp4VDhiUFJoaG9JSGdhQ0xPY05TTy1WWGt0VmxOdjlsYnhRUDNpdnoycElNYU1MTmZRZkJkRVlqd1ZGRDF0Rjg3bEx1UklkT1RQZw?oc=5",
@@ -39,14 +47,6 @@
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ld0tISk9pU3N1bmlGTDIzZzVDeEowNGhsUzNBMnR1VGRSdFMwZ29VUFh6OGVMSEFXSWFxOHBFZm1KS2lORktyODdMRnNfZGhXY0ptWFEzeFVKWVNUVDh1VU43MA?oc=5",
       "published": "Thu, 22 Oct 2026 07:00:00 GMT",
-      "label": "News & research"
-    },
-    {
-      "type": "news",
-      "title": "Why menstrual-health policy must move beyond products",
-      "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnZFSkV5Y090Q3FIUzh6ZExESFJfSnQ1WEV5SVkxRGRMQUowTEhUSmsxN1R3a1pIbm9xWVNvOVhrUnhHZ3pjRE5icEdWdjRISmxxMEIyR0NkbDBaNGliZXNuSjhhVnk4UE9ZS0pXUnVCMDRXcEpRQWxOZTlyY0JRb2dQekd6RnhmaVdoMHM1Slg1SlBqeWlCUzlGSThhcTZfb19YeWc4dGxQTUZRNHc?oc=5",
-      "published": "Thu, 18 Jun 2026 07:00:00 GMT",
       "label": "News & research"
     },
     {
@@ -131,18 +131,10 @@
     },
     {
       "type": "news",
-      "title": "Vineeta Singh on why the luteal phase feels harder in her 40s: ‘Bricks tied to my shoes’",
+      "title": "Periods Likely Don't Sync Up, Busting One of Menstruation's Most Believed Myths",
       "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPenc3NmoxTUlGUWVCQWw2cEd6TndIYnV1aURPTkxfX01DV05FelFLenp6dUhRazJvLVpSLWNtbFZyZHNtdWkyZ0J5WlNzdXBrMVBrLWxxa0htVVlHY0tESmlSNFh0N1h4b0V3UXY1bnk4WHhDbm80anJlSDdCdU9mdWM3WjBlc3NtSldBUWFfcGczZEVheHVLR1AwckV1TDMtQ2JQU2xIV1JBVENqcmdRek1jQTNmYW_SAb4BQVVfeXFMT2U1X2Vid04tX0lHTVJxOS0wQjVjVmpzeURPUENvZUJUUHBEN2hVblRJSXd1UklkWFNBLW52djBGdGdvdGFyNW5XdWo3OEtXS3lxM09sNzZvNUdSZmJvR3hTR3hNRHZFVUpOOVBHN3ZPWkt5VWFxZ0NfeXVEb2RXYW9KRjdkZnhXdGRKUWhZRGZiTzJwSHgwclM4X1VMb3Q2d1FmNGF5SzcyalZFb2Y5QUZCVlFXNU1wX2lXdGRKQQ?oc=5",
-      "published": "Fri, 18 Dec 2026 10:30:41 GMT",
-      "label": "News & research"
-    },
-    {
-      "type": "news",
-      "title": "Supreme Court calls for policy framework on menstrual health of law students - The Sentinel",
-      "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQODFuZVhRcXFwNzEwT0NqZjVVT3hzUHB6eld3S2M3RG5nT2xvWkFUNmRRV1NYdElPV2lBMXBwTEFES0t6c2Rhb01Wb3FfMll0SHljT3N6dGN1eDh4MEtHbHhMeVU5UjhoNC1vVXNYZ1lOTzl3UTlTMl9fZkpGOGNXNnVmNjNwR1plUUItMkxfSVY5SFJhOXVZZ3hFU1J1cHd0M0hXSUh0VjV2TEN2MGp2R09xdURGR3RzYVVYeFBXcjFMby1rY1NmVXBR0gHXAUFVX3lxTFAzVmk5WVNnT1FSX2xaUy10VXJpUVloS0daOE5JQjVlZ0R4WG1qQ3VDTmxUTXJxcVdCQlAweUxjVGlDbGl5Zm81SFAtSl9fZF9GZzVhamNTRjZ5M3dYdXVIZC1LcXZzcUtJcmxSNWRvTWx6Mm5haFpFVjdkZktidlpkanNlNE9iWjBnTGI3Mzk4My1qYVhjNmJUeENCaEZfQnNuN1lBdWZtVWhIdDB2aFdZWHlkb1QxbjA3SHpSM01kWkZuWTNabkVkaERqUjVFakItNWJWdXN3?oc=5",
-      "published": "Fri, 18 Dec 2026 10:17:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSmdWWWpRWExsR0NGZHB1Ym1zdlRJSTNKRUs2UW9uVWU2b0hqRU5JU0ExX3BDYU5NakhyS19TUjgzcTZzeHpXU05kaVdaN0cyN3ZaeFlWTkdpbnhQY2kyMlJFNlIyWmp6TkJKOHo2ZzNiWXFhQ2g5b1hscGZnR3l5cDhNdms4TENaVEs5UC1mNHgxY0luNjZaTkRCektEOHY0NlkzWndzMXhPWk5nWUx4UjdIMXNZY2dT?oc=5",
+      "published": "Fri, 18 Dec 2026 23:32:09 GMT",
       "label": "News & research"
     },
     {
