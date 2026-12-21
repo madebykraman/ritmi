@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-21T05:46:30.539547+00:00",
+  "updated": "2026-12-21T15:33:08.560966+00:00",
   "items": [
+    {
+      "type": "news",
+      "title": "Exploring what teenage girls know about menstrual health and how they learn about it",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZVgtUjRaREE1TUNiZ25RY005WHRPbWNkaloyeTRpcWtHQzh6RVBjLXY4S2hiX3NRdERHM1gxQVpDQ0ZKQmxra0U5Y3ZlZThVNUZHdWxwLTM0UE9lb2gxSnJwT3p1Ny1kRlpGRzdKZEJEbGVXNkN6V2NHeWRiTGxxeTBRUExTcVY4ejJ1WG5SZUFsZ1IwbFFGMDJuclBiRUFqS1NEcktXdXVEcUswTF9ZYXhVeC1rQQ?oc=5",
+      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "label": "News & research"
+    },
     {
       "type": "news",
       "title": "Sanitation barriers, lack of awareness and unaffordability affecting menstrual health management among urban low-income group, informal sector women workers: A study from Mumbai suburbs",
@@ -27,18 +35,26 @@
     },
     {
       "type": "news",
-      "title": "The Best Period Tracking Apps for Data Privacy in 2026",
+      "title": "Dutch privacy agency warns of risks in period-tracking apps",
       "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ld0tISk9pU3N1bmlGTDIzZzVDeEowNGhsUzNBMnR1VGRSdFMwZ29VUFh6OGVMSEFXSWFxOHBFZm1KS2lORktyODdMRnNfZGhXY0ptWFEzeFVKWVNUVDh1VU43MA?oc=5",
-      "published": "Thu, 22 Oct 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd3ppRjVWQ2F1cE5ZdDdvMy1ubUwxTk52VkI5cEFtVWptQ1YyajZTRUpwekdNMi0wME8yRFhFWVc1ZUJKUGstNm9hM2VsaDhCT0t5eDBGMmM1a21Rc0l5Yk9kLVRPd1ptUlZwa0R3NnZmQzI5VnFJLVZOaGZqcllWODBabmhvWlh6WGxF?oc=5",
+      "published": "Tue, 04 Aug 2026 07:00:00 GMT",
       "label": "News & research"
     },
     {
       "type": "news",
-      "title": "Op-ed: New York is falling behind on health privacy and needs its own HIPA now",
+      "title": "Bonn Dialogue: breaking the cycle – putting menstrual hygiene at the centre of environment and health",
       "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRnY5ZjQ3X2l4ZnhhdmxBMjJKREFuYjB5ZTRPN1hiVDRCSm01Rm9XdnB2bWhmMFFod0tDeUF4SldBbU1ldk9SdDZwN0FyQm93OUd5dFI3TWpvMjc2Z3NlSzR5c0o4UlhDLVdDSUl0d0VqamhkVlRLbm40M1VrT05INDI5cUNhdzNOWkFrODlLY1U?oc=5",
-      "published": "Thu, 17 Dec 2026 17:36:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxORjRmRWthZkpMNUt6cXBGNmZaaVVGYjdQUlZfTHNFWGo2NlF4bEhMOThtWnlaVkRERTZ5VmxYSFkxb1V4b0FZc0NqdEw0UjNOSXVrOC1pYVRRdUlGaEVNZHJtX1pRUFhWaHFnalprczVlXzdvempyTEZRMWhodXVfT2tUX05ZMkM0R1E4a29MNTRnMmpkTFpnN2RfMi14RDNMbE5ldGpSWGZyTFE0aV92U0NLbzdFWXhJblJxbjd1QWp4VDhiUFJoaG9JSGdhQ0xPY05TTy1WWGt0VmxOdjlsYnhRUDNpdnoycElNYU1MTmZRZkJkRVlqd1ZGRDF0Rjg3bEx1UklkT1RQZw?oc=5",
+      "published": "Thu, 28 May 2026 07:00:00 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "The Best Period Tracking Apps for Data Privacy in 2026",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ld0tISk9pU3N1bmlGTDIzZzVDeEowNGhsUzNBMnR1VGRSdFMwZ29VUFh6OGVMSEFXSWFxOHBFZm1KS2lORktyODdMRnNfZGhXY0ptWFEzeFVKWVNUVDh1VU43MA?oc=5",
+      "published": "Thu, 22 Oct 2026 07:00:00 GMT",
       "label": "News & research"
     },
     {
@@ -59,10 +75,10 @@
     },
     {
       "type": "news",
-      "title": "India’s menstrual waste crisis: Why millions of sanitary pads end up being burned or buried",
+      "title": "From breaking period taboos to transforming classrooms in J&K",
       "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZmppV3FEZzRkX2tVWHFzcldlZVJTcC0tMVpJa3NXTmVfOElCTTBZckdwTUtDMC1aRk1mdTgtNXVtbVNHQ3B1bTdQYkJYQWdSWUZHVTJfZzVnQkhSSnI5TUpHeWJDMk9xZFVEZjRrNFlnQVY1aDB3cFJHalBYYkFoREFFZFVxVVJGZnR3VENWd1E4eW5VMHZpcVZwRWVwb3RrZzdTNEcweTNTZWhzdmJPUGZlWEVwdVFzX2t2N0hQcXdUcVNxTHFneUN0WdIB0AFBVV95cUxQcERzazZRVVYybEhTSUUwMTBUMWpnaWlzU20tMVZPT1J3aFYxNE1hSTY2SnZMWUNtTkVSVjdFeFEtWHE0clcxb0xoVjFKT3h0cXFSYldPMlg3d0hrTXI1R19DR0Q4TktpQzFxNmtlTlZKaVlLT1l5RWVkRnpOOEczTjhxM0RyRmRlbjJtbExuUGU1LTdoT21xWEVmcG5WVFhtX0ZfczhZMGFabHQ2TjlkMVYwUGtGNDFJNEFvNUQzMDgwTldoMnlxa29HOG1TT0tp?oc=5",
-      "published": "Sun, 20 Dec 2026 10:47:01 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa1JFNW5Kckd0a0JPZm4xblhrZUtyeXZLTGJucGYtcjZjRF9tZnlmbFltN1ZEMUdyampLRnFSSGU5YTZ0MDVVU3VrdWRMZjZtbDV1QjVINHVfU3JyRXp1Mko0SlRvVE9WQTViVjJMZzhmN0NHWGVPQ2d3MzI3Mjd1bGZFZjRYZHFhVW9DR081U05ScTRNVVF3RVZQWWdnRllJNk9EcDFwb1hQUVh5QUNFcmJwUm4ydmJnQWZuSTBqNkbSAc4BQVVfeXFMTm53X3VEWTFZNW9VSWJSYjF3WGFFYmJEdTRINTQwTE1FOE9hR0hRYWltY2xRaHdMaEwtWG94REZtYmhtM3RYQU00V0pOZnYzelkxaWRMbWR4MkI5WkpteFdyckRQZi1hMUZ1UFNaa2p4Xzd5OUxaNFlTUWtaa21CNEk2bmRqQkpYOUVKd1hzZS1fNzNPdHRLNWVnVU5tSFdONjN6NmoxZUhnRFhNdlFMQUdndW8zbjBMWnJPTDZRN05tQzM2aGtzZXpVU01OMnc?oc=5",
+      "published": "Sun, 20 Dec 2026 02:07:03 GMT",
       "label": "News & research"
     },
     {
@@ -79,6 +95,22 @@
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNTTkydzlzN1Z6R25yYmF5NmVCZkZ1OFdvZ0JaM1cyZ1hWU2dDZW5UQ0hWaDRCU0hpOE9vdkMxRTFvOFhBelM4cXNPQjBKdlRQVXVfTUtKekF4X1Q1ZDVHZlNVOXFrYTVjaFJUWG9DcWlLQVF6NHN0R0dMM3RCZ01BLWRyVHAwWFVmR3ZzRVR0a2NGajQzXzBvQnBHLU9WcVhGaWlCTGwybWZiTmN0VTVrQThuRTJ3RzNoX1h1Zkd3enJUUXZGbkN6eFhtMkxfd1B4Z2tLeGowSjFCNVREZEx6YTdwSVJUczhOMnNWZkdUR0tqVlhEUzRQZWEzZE1SeVhJV01kY2t6Q0VPeElVdTh6ZzlHcUhpVDTSAZwCQVVfeXFMUDBVZV9zTVdjVXl1ZDAxSU1oaGdxcGNtNGE4UTl2akNxbS1xOGpuSzd3dUhTME42SmItUjlEYXV4Ukg4bGFSLUlIQ2VyRlB3cC1oQTlmM00xWG9GbDVmbXF3QmVpNFF5VktqZjYzajNteWZxQmtobDcwRjJWNHBTcGFBVG5aRWp5ZGZSVkI3ZDJpdWtxZDlXQUlMNS1vSkhUY3Roc0N4TmlKblBNUkVKYmwwbTcxM3NlbXNRWk13anhLR3Z0aEVaMkRqa1h3R3RyTWY3eENiRmFDc1F2V3RRZTZmbVhybzh4LUJWTmVlaV9QVWJJY0ctV1JxTk9GYzExTUpneGNVTGU5ZGYtWFRLSWw4ei1ZNE56WG14VnI?oc=5",
       "published": "Sat, 19 Dec 2026 08:58:00 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "Early Hormonal Contraception May Reduce Height in Teen Girls",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaDRLT3ZFbDluZmFGcjZfTVdMUmZ3Y29TclVzNzdTR3RUalNvUk5oTHgyelVpVndrNTI3QVBNbmo2aGZOajh0eDd4ZndGUHp2WndKUGtnamxENHk3SDVWc3ZqVjJ4QTdDMkR1MUE2ZnY2NkU5cmp6QWJEaW9tUmR4Sl85TmxHdExhQ1NmM0NfdUE4ZUcydkU0cDFYMTNNdG9ZYXZhNFVqYkMxVXc?oc=5",
+      "published": "Mon, 21 Dec 2026 09:27:22 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "Gynaecologist shares common menstrual health complaints women reported this year | Health",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbXpKbHdVNFlWRWRSNzRZMW90NXdMcUh1alRmcm4zSmt4TkgwVWhoRTBOdHVYdEFCbGtLdWFTQy1mVndlRVFHSExJdFNBWE5ueXBnc0lmN01vMnFxci1nN0F5TE5TcEw0cDBBd2tkQUk1OTlNTU9yaDlhc1JfVzZTaE9BeHNWTEN4OUJ5RE5FSjhFS1RjLTJEYlE0cGdmYTRVX1VBcXVQSmxFNjBrZzFCNDI4UER3VFF6d25FYzVrUnlqckZ1OFZhbEJ3ZkJyWVJDX3I5b1RUMzVVSGIwcHA4SVZ4Z9IB6AFBVV95cUxQTzBjMmV5RFV3bnk4eFlqTVdfemducmxISWd1SjNuajFzcGZ4YlAxT0dWT1ZTX2NrY2xDeVlnTkVVS3NwcHlhMWVOQzNGanhxR0VzLTkzM0pRc2lzM2xTdTR2Yy05WHkzOXlhNVQ5UFh4SDNfZVpsSUxDRzRpMGtDOWVib1FRbHpnbGU3eUx2ekxQR3VWY0JuQUEzU3ltOVItVlo4Sl9MYklkV2J5MjBMQzJQczJXNUxtVkJ3ZlZSOE9RMGQ1d0NUSGJrcUFCRVE1aU9GcTQ3cmpSdXBWalNLRnNWS29WUUxI?oc=5",
+      "published": "Mon, 21 Dec 2026 07:18:16 GMT",
       "label": "News & research"
     },
     {
@@ -119,6 +151,14 @@
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PNnVSUGxaZTZwQVd4am10Ulp5RC01bWdUdm1GRnk2Um5BWlQxRG05bXdVN1FmaGJaWld3SXBUbFlNaVR1bzVBWEJ0cnZDTmZzMjVMNGd0V0RucFpsVFBGWkNrNUZVQTFUcnBJVFVRaUNsNEU?oc=5",
       "published": "Fri, 21 Aug 2026 07:00:00 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "The Hidden Costs of Menstruation",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oUTVTTm9Pa2wtaWo2NGpzUnNndHExX1pGZ2VmdTRJUmVHdVkxRFlBQ3BMbFktNWJxTVNVSkhLQUNtbzB0Y2ZaN01qR1hDVGFPanAxQUVTVGRsSk03UWhVUERhZ2pvejJyQlRXbDNtNVlUS2JnQWFBTQ?oc=5",
+      "published": "Fri, 18 Dec 2026 04:28:47 GMT",
       "label": "News & research"
     },
     {
