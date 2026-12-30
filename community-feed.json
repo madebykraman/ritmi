@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:01:14.709129+00:00",
+  "updated": "2026-12-30T06:37:43.732855+00:00",
   "items": [
     {
       "type": "news",
@@ -15,6 +15,14 @@
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZVgtUjRaREE1TUNiZ25RY005WHRPbWNkaloyeTRpcWtHQzh6RVBjLXY4S2hiX3NRdERHM1gxQVpDQ0ZKQmxra0U5Y3ZlZThVNUZHdWxwLTM0UE9lb2gxSnJwT3p1Ny1kRlpGRzdKZEJEbGVXNkN6V2NHeWRiTGxxeTBRUExTcVY4ejJ1WG5SZUFsZ1IwbFFGMDJuclBiRUFqS1NEcktXdXVEcUswTF9ZYXhVeC1rQQ?oc=5",
       "published": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "Supreme Court directs implementation of menstrual health facilities in schools",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOak5pMmN5SUFablhmTVJsUHVJN2tnN284NHNpY3pOazZQV0pRVVQ0Z2hsSEo0MmlDQjI5b3ZSbEozaHR3TTBsY3Ewemx3UEhOZVdYYkFnQmljYnpoMHYyUGhZMjF6N2hpMWp2YzUwUHFSeVRpN2dMeERSYk9jOHl6eFVHc1hySng3U2k5YmNtRUZldXZmTC1RM21FNmpOcGI5Z3NFNTdtelV2NFIyd2p1dmdFOA?oc=5",
+      "published": "Wed, 18 Feb 2026 06:36:12 GMT",
       "label": "News & research"
     },
     {
@@ -83,6 +91,22 @@
     },
     {
       "type": "news",
+      "title": "Why menstrual-health policy must move beyond products",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnZFSkV5Y090Q3FIUzh6ZExESFJfSnQ1WEV5SVkxRGRMQUowTEhUSmsxN1R3a1pIbm9xWVNvOVhrUnhHZ3pjRE5icEdWdjRISmxxMEIyR0NkbDBaNGliZXNuSjhhVnk4UE9ZS0pXUnVCMDRXcEpRQWxOZTlyY0JRb2dQekd6RnhmaVdoMHM1Slg1SlBqeWlCUzlGSThhcTZfb19YeWc4dGxQTUZRNHc?oc=5",
+      "published": "Thu, 18 Jun 2026 07:00:00 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "Fortis Vashi opens menstrual health clinic in Navi Mumbai",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjJVQ2NfTkxQNl9XSEEtMXlVUzl3ZlJ6WFFZT3NBWHRFZm1VbTd5NUVtbzZLZl9taHlYV0QtVzZ4UHpXejlFR2hzRVNZOUJtX3ZjcWxOSkw5S0ZGbTlPbkJxcVh4MWkxdW5IbDZBWHhfN2hjbXlnOUNOcGs2ZlRaMkZmZGtua29TX1NSWnQySFY1NTBsMUNYR0FsY2tfQQ?oc=5",
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
       "title": "Menstrual tracking app use in menstrual health management: a cross-sectional survey of user concerns, goals, and strategies | npj Women's Health",
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nUjFqT29LMnZEaU5xWFBoaWFOcGVFd1IyZXBtNmJzcE1hVXdOcklaOFZOYUtfVjY1Ny1uS21Tal9hckhOeHdmcEtmNTRUYm5hV1JVUUg3ZVNuR3ZVbGw0?oc=5",
@@ -119,6 +143,14 @@
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PNnVSUGxaZTZwQVd4am10Ulp5RC01bWdUdm1GRnk2Um5BWlQxRG05bXdVN1FmaGJaWld3SXBUbFlNaVR1bzVBWEJ0cnZDTmZzMjVMNGd0V0RucFpsVFBGWkNrNUZVQTFUcnBJVFVRaUNsNEU?oc=5",
       "published": "Fri, 21 Aug 2026 07:00:00 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "More Girls Will Finish School if India’s Supreme Court Ruling on Menstrual Health is Implemented",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcWgtWXR3YVoybWtxN2oyWjVtTEtyUlctcTE0TW0wTmZLTGJSc3piUE12S1hnX2c1c3M4enhDanRpLVFEMmU1MFVVM2dmSUh2QVNTajhGQWM4aEtxcFJjTk4tc0kzSGlhODhMcEpfTVhLUlNDOUh4U0Zvd1NicHdyNVpLUU5weU1ZQS14dm1JMWE1UWlFdHQ3dXZlamRRc3FYVE9rR243TWJqOWRiT1ZRaWJfS2g5Q2dCS2tSSFZRWDJ0a1hwc1BZ?oc=5",
+      "published": "Fri, 08 May 2026 07:00:00 GMT",
       "label": "News & research"
     },
     {
