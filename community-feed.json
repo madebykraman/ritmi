@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T19:55:32.044408+00:00",
+  "updated": "2027-01-02T06:31:50.283705+00:00",
   "items": [
     {
       "type": "news",
@@ -27,10 +27,10 @@
     },
     {
       "type": "news",
-      "title": "Menstrual tracking apps and concerns about data privacy",
+      "title": "New questions arise about the health benefits and privacy risks of menstrual tracking apps",
       "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbHhKZlIyTkRiVkFwbWt6Yk95QmZxaHdPSjVzYWc0YTI5dXBuYzN1Z2pxN1EyUmw2cnJjS25xeXNpVjVhVFVUbGpxYjRCemxST1NlWFBpNzByZUZDUkstNm4zNGt4MU9waXRVQTRYa0VuZTl6SmpnVjJxYUlpUXBORzRmVTNNazVTak5F?oc=5",
-      "published": "Wed, 15 Apr 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUEpKZTg4c1RpeHJRU1dpel84SmNRU25xUjdCczhocGJMTm96aWlFLWU3M05YdXQ0b1BPVkpmNTZDRkR1QTdVelNIRHh2dGFESFVUV1JaVlVTc1pyNmdfRnVxSE1FdFotYk1DSEJzbE9BNU0zcUg1SXVvRTZTNjNDeG1yd3cwN2t2c1J2V3RNWHF1NGc1R0ZZYXcwdjhJU1ZuZjljaGZuMUlRd2ZwNmhOd1ZaVEVpRE45VTNDbTExX2R4dmZkUVhzUktfUDhnRVBL?oc=5",
+      "published": "Wed, 07 Oct 2026 07:00:00 GMT",
       "label": "News & research"
     },
     {
@@ -83,6 +83,14 @@
     },
     {
       "type": "news",
+      "title": "Why menstrual-health policy must move beyond products",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnZFSkV5Y090Q3FIUzh6ZExESFJfSnQ1WEV5SVkxRGRMQUowTEhUSmsxN1R3a1pIbm9xWVNvOVhrUnhHZ3pjRE5icEdWdjRISmxxMEIyR0NkbDBaNGliZXNuSjhhVnk4UE9ZS0pXUnVCMDRXcEpRQWxOZTlyY0JRb2dQekd6RnhmaVdoMHM1Slg1SlBqeWlCUzlGSThhcTZfb19YeWc4dGxQTUZRNHc?oc=5",
+      "published": "Thu, 18 Jun 2026 07:00:00 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
       "title": "Fortis Vashi opens menstrual health clinic in Navi Mumbai",
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjJVQ2NfTkxQNl9XSEEtMXlVUzl3ZlJ6WFFZT3NBWHRFZm1VbTd5NUVtbzZLZl9taHlYV0QtVzZ4UHpXejlFR2hzRVNZOUJtX3ZjcWxOSkw5S0ZGbTlPbkJxcVh4MWkxdW5IbDZBWHhfN2hjbXlnOUNOcGs2ZlRaMkZmZGtua29TX1NSWnQySFY1NTBsMUNYR0FsY2tfQQ?oc=5",
@@ -103,14 +111,6 @@
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLW1kOXgtUng0bTJLT0hpM2JVSWVBUlZoSlFCRUtfNjFwbUFBVnZXN29LUGx1ZjlEYXNvOXhQeXhpLTZCZW5WeEhOZEk2cnRxcTR6WVBvVUx5S2pPWkFCd3BqU0gtQUhRNlhjQVJ1WVEyUkVIOUYyeWhLYzNHemlNcUQ4azVNSTRZY0lfTU5iRkJjaGlxdzY0dlpjdnYybTlhZVlka0tqSTdCT2txb2JnMG1vXzdtaVVwTUhvSWJlZ2MxSjZyUVE?oc=5",
       "published": "Mon, 28 Dec 2026 22:54:50 GMT",
-      "label": "News & research"
-    },
-    {
-      "type": "news",
-      "title": "This Period-Tracking App Actually Keeps Your Data Private",
-      "source": "News · public RSS",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00TmJ1SjFNX055d2lVYVdHT3F2NlZsT2JhTk1zaTVNNU5yWnJLeFVrYTYtcUxJYTJ5YVhtZ3QtV0JNcEcybU0tSDYtQ1ZYcUpnbWNScFNxVUoxZTBHTmhhY2tpeXo?oc=5",
-      "published": "Mon, 20 Jul 2026 07:00:00 GMT",
       "label": "News & research"
     },
     {
@@ -143,6 +143,14 @@
       "source": "News · public RSS",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlaXlvRVZUcXR1SWZSelFLNTJLUHZUamRneXlxTjdoN1FCTjlHRHpHdThmUmN4ZW9iVWxjM3djbWN3RHpKXzlESzNwUnBrb3NqdVh0aG1nVFd4aU01TzA0Z0dkWGZ3WEVuc3A1bHh5aTh0RjdSTndKcEE4UmNvc1k?oc=5",
       "published": "Fri, 02 Oct 2026 07:00:00 GMT",
+      "label": "News & research"
+    },
+    {
+      "type": "news",
+      "title": "Flo App users reach $3.5M settlement over period-tracking data shared with Google, Meta",
+      "source": "News · public RSS",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRUlYdEhCd3F6cU5KcUFXOVdPV0x4Wml4cUNpUGRRTUhaeEVLaWNPZ2t3V3F0bkdBUy03aEk0bTZ3dzZIaWJfVTFFNjlrTXNNdjlsMHBOSzVld1pCTmlEdXQzb1k2SWF0RnNDMElWSVlZNmpqYWU2U2huMF9yUVN1eFhrQlc5Q1huVDBDLWd1Qkw1cGtaZTM2WEkwemZCa01nRU5IY2J1MDd6Y28wSURpR0gzbThfaFh0SndOSHVwRDEtUU1POG01UEpoRE5zUQ?oc=5",
+      "published": "Fri, 01 Jan 2027 17:41:53 GMT",
       "label": "News & research"
     },
     {
